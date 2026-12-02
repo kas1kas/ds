@@ -26,7 +26,7 @@ nano ~/.wordclock/config_loc.toml
 # hardware = "11x10H"   # horizontal LED strips, 11×10 grid
 # hardware = "16x16V"   # LED matrix panel,      16×16 grid
 ```
-- sudo password only once: add Defaults line
+- sudo password only once: add Defaults line (not advised, unsafe!)
 ```
 sudo visudo
 ```
