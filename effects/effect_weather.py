@@ -1,4 +1,4 @@
-__version__ = "1.2"
+__version__ = "1.21"
 
 import time
 import math
@@ -11,7 +11,9 @@ class EffectWeather(BaseEffect):
     - Background color based on temperature (windy.com style).
     - Moving dark band based on wind speed/direction.
     - Raindrops falling top→bottom (panel space, y=0=top).
-      Drops switch to a contrasting color when the background is bluish.
+      Drops are blue above 0°C (rain) and white at or below freezing
+      (snow/ice/hail), chosen from the temperature itself.
+      Drop brightness follows the background brightness factor.
     - Time displayed in white on top.
     """
     name = "Weather"
@@ -58,9 +60,9 @@ class EffectWeather(BaseEffect):
 
         self.precip_scale     = 0.15
         self.drop_speed_range = (1.5, 3.5)
-        self.drop_color          = (64, 0, 255)     # normal drops
-        self.drop_color_on_blue  = (200, 200, 200)  # drops when background is bluish (light gray)
-        self.drop_blue_threshold = 100              # background blue channel (0-255) at which we switch
+        self.rain_color       = (0, 140, 255)     # blue rain (above 0°C)
+        self.snow_color       = (255, 255, 255)   # white snow/ice/hail (0°C and below)
+        self.freeze_temp      = 3.0               # drops are white when temp <= this
         self.max_drops        = 150
         self.drops            = []
 
@@ -112,10 +114,16 @@ class EffectWeather(BaseEffect):
         max_cols, max_rows = self.get_dimensions()
         base_color = self._temperature_to_rgb(temp)
 
-        # Drops get a contrasting color when the background has a strong blue component.
-        drop_color = (self.drop_color_on_blue
-                      if base_color[2] >= self.drop_blue_threshold
-                      else self.drop_color)
+        # Drop color from temperature (not from background color):
+        # at or below freezing -> white (snow/ice/hail), above -> blue (rain).
+        # Then dim with the background brightness factor and gamma-correct,
+        # same as the background pixels.
+        raw_drop = self.snow_color if temp <= self.freeze_temp else self.rain_color
+        drop_color = self._gamma_correct(
+            max(0, min(255, int(raw_drop[0] * bg_factor))),
+            max(0, min(255, int(raw_drop[1] * bg_factor))),
+            max(0, min(255, int(raw_drop[2] * bg_factor))),
+        )
 
         # --- 1. Temperature background + wind band ---
         # All coordinates are panel space: y=0=top, matches setcolor_x_y convention.
