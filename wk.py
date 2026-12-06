@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-__version__ = "8.40"
+__version__ = "8.41"
 # Woordklok — single HARDWARE key drives all wiring and grid decisions
 # 8.21 Use open-meteo, debug logging only
 # 8.22 Display Raspberry Pi hardware model in web interface
@@ -15,6 +15,7 @@ __version__ = "8.40"
 # 8.32 Weather 1.2: Drops now gray when background is blue (temperatures below 0)
 # 8.40 Weather thread sleeps (no provider polling) unless a weather effect is the active display.
 #      Resumes automatically on switching back; fetches immediately if data is older than the update interval.
+# 8.41 Weather 1.21: freeze to change dropcolor
 import json
 import tomllib
 import logging
