@@ -42,16 +42,21 @@ Defaults        env_reset, timestamp_timeout=-1
 - in your web browser type ipaddress:8080/ or woordklok13:8080/
 - save a shortcut or add to the homescreen
 
-## 5 OPTIONAL: install Comitup
+## 5 OPTION select a wifi network setup method
+### 5.1: install Comitup
 ```
 https://github.com/davesteele/comitup
 ```
-### Moving the Wordclock
-When moving the wordclock to another location, you can connect to the new wifi network with the procedure below. If you give this clock to someone, make sure to give them this procedure.
+### 5.2: install AccessPopup
+```
+git clone https://github.com/RaspberryConnect/AccessPopup.git
+```
 
-### Set IP address on new network
+## Moving the Wordclock
+When moving the wordclock to another location, you can connect to the new wifi network with the procedure below. If you give this clock to someone, make sure to give them this procedure to set the IP address on the new network.
 
-- use your phone to set the Wifi on the wordclock:
+### use this for Comitup
+
 - click/select Wi-Fi (icon) on your phone
 - look for the wordclock wifi: **comitup-xxx**
 - connect
@@ -67,6 +72,10 @@ When moving the wordclock to another location, you can connect to the new wifi n
 - type **10.41.0.1**
 - proceed as mentioned above
 
+### use this for AccessPopup
+
+- click/select Wi-Fi (icon) on your phone
+- look for the wordclock wifi:
 
 
 
