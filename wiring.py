@@ -1,5 +1,4 @@
 # -*- coding: utf-8 -*-
-__version__ = "8.00"
 # wiring.py — LED strip wiring layouts for the Woordklok
 #
 # Translates logical coordinates to physical LED strip indices.
