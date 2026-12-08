@@ -1,14 +1,15 @@
 #!/bin/bash
 # ==============================================================================
 # install_wk.sh - WordClock installation script for Raspberry Pi
-# __version__ = "8.32"
+# __version__ = "8.4"
 # v8.32 disable bluetooth in step 2C
+# v8.4 branch unify is now main
 # ==============================================================================
 
 LOGFILE="/home/pi/wk_install.log"
 VENV="/home/pi/wk_env"
 PROJECT="/home/pi/ds"
-BRANCH="unify"
+BRANCH="main"
 CONFIG_DIR="/home/pi/.wordclock"
 CONFIG_LOC="$CONFIG_DIR/config_loc.toml"
 
