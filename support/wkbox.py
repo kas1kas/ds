@@ -1,5 +1,4 @@
 #!/usr/bin/env python
-__version__ = "1.0"
 #made by Gemini Pro on 21-April-2-26
 import math
 import sys
