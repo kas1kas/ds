@@ -1,5 +1,4 @@
 # -*- coding: utf-8 -*-
-__version__ = "7.80"
 import logging
 import bisect
 import time
