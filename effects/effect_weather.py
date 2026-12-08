@@ -1,5 +1,3 @@
-__version__ = "1.21"
-
 import time
 import math
 import random
