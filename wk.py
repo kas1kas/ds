@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-__version__ = "8.41"
+from version import __version__
 # Woordklok — single HARDWARE key drives all wiring and grid decisions
 # 8.21 Use open-meteo, debug logging only
 # 8.22 Display Raspberry Pi hardware model in web interface
