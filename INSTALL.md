@@ -10,7 +10,7 @@
 ## 2 install software
 ```
 cd ~
-curl -L https://raw.githubusercontent.com/kas1kas/ds/unify/install_wk.sh | bash
+curl -L https://raw.githubusercontent.com/kas1kas/ds/main/install_wk.sh | bash
 ```
 ## 3 config and reboot
 - **personalisation**
