@@ -1,7 +1,7 @@
 # Woordklok ds
 ## Workclock software
 
-the matrix wordclock
+the matrix wordclock with a live weather background: temperature, wind and precipitation
 
 ## computer
 - Raspberry Pi **3B+** or Raspberri Pi **Zero2W** or Raspberri Pi **Zero W**
