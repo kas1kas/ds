@@ -60,7 +60,7 @@ class EffectWeather(BaseEffect):
         self.drop_speed_range = (1.5, 3.5)
         self.rain_color       = (0, 140, 255)     # blue rain (above 0°C)
         self.snow_color       = (255, 255, 255)   # white snow/ice/hail (0°C and below)
-        self.freeze_temp      = 3.0               # drops are white when temp <= this
+        self.freeze_temp      = 2.0               # drops are white when temp <= this
         self.max_drops        = 150
         self.drops            = []
 
