@@ -4,7 +4,7 @@
 - a matrix wordclock
   - with different backgrounds
   - like a live weather background: temperature, wind and precipitation
-  -  See and try the clock in the [web simulator](https://kas1kas.github.io/wksim/index.html)
+
 ## computer
 - Raspberry Pi **3B+** or Raspberri Pi **Zero2W** or Raspberri Pi **Zero W**
 - size 1: 467x467 mm
@@ -43,3 +43,4 @@
 
 ## Diagrams and pictures
 in /support
+See and try the clock in the [web simulator](https://kas1kas.github.io/wksim/index.html)
